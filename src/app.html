@@ -1,0 +1,10 @@
+<app-navbar[count]="count"></app-navbar>
+
+<div style="display:flex; flex-wrap: wrap;">
+    @for (item of data;track $index) {
+        <app-card [data]="item" (out)="myfun( e:$event)">   </app-card>
+    }
+</div>
+
+<input type="text" #temp>
+<button (click)="mybtn()">click</button>
